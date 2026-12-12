@@ -18,3 +18,5 @@ README:
 --I only authorize the use of the source code if it is for creating something VERY different from the original project, adapting it for other operating systems (e.g., Linux, iOS, Windows...), or transforming it into a full-fledged operating system.
 
 All Rights Reserved ©
+
+_Made in Sketchware Pro v7.0.0_

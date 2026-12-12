@@ -1,7 +1,7 @@
 # DroidToySystemOS
 
 Hello! I’m Zigart Gamer, and this is my new project on GitHub. Introducing:
-Android Toy System Operational System (Freemium Edition)
+Android Toy System Operating System (Freemium Edition)
 
 What on earth is this?!
 DroidToySystemOS is a pretty cool little project that simulates an operating system (if you can even call this application an operating system—haha!).

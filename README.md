@@ -1,4 +1,5 @@
 <img width="769" height="1024" alt="image_bolo_de_pote" src="https://github.com/user-attachments/assets/752cb736-38cb-4ce1-a241-0746cf47fc0e" />
+
 # DroidToySystemOS
 
 

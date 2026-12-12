@@ -1,4 +1,5 @@
-# DroidToySystemOS <img width="769" height="1024" alt="image_bolo_de_pote" src="https://github.com/user-attachments/assets/1889feec-0452-49eb-a164-7dba3d16f2e5" />
+<img width="769" height="1024" alt="image_bolo_de_pote" src="https://github.com/user-attachments/assets/752cb736-38cb-4ce1-a241-0746cf47fc0e" />
+# DroidToySystemOS
 
 
 Hello! I’m Zigart Gamer, and this is my new project on GitHub. Introducing:
